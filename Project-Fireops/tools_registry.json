@@ -1,0 +1,204 @@
+[
+  {
+    "name": "Expense",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-MRun/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/secure browser (copy 1).desktop",
+    "last_used": "2025-10-06T15:55:32.653096",
+    "use_count": 12,
+    "favorite": false
+  },
+  {
+    "name": "Camera App",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-CamUs/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/cam.desktop",
+    "last_used": "2025-10-09T16:33:58.536348",
+    "use_count": 3,
+    "favorite": false
+  },
+  {
+    "name": "Tool Management",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Project-Toolkit/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/tool_management.desktop",
+    "last_used": "2025-10-06T15:10:50.492082",
+    "use_count": 1,
+    "favorite": false
+  },
+  {
+    "name": "Communication Centre",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-Comcentre/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/comcentre.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "Pycharm",
+    "exec": "/home/kali/Documents/pycharm-2025.2.2/bin/pycharm",
+    "icon": "/home/kali/Documents/pycharm-2025.2.2/bin/pycharm.svg",
+    "comment": "python editor",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/Pycharm.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "PassVault",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-PassVault/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/passvault.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "RawTherpee",
+    "exec": "'/home/kali/Documents/apps /RawTherapee_5.12_release.AppImage'",
+    "icon": "AdobePhotoshop",
+    "comment": "image editing",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/RawTherpee.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "Secure Browser",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-None/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/secure browser.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "Webstorm",
+    "exec": "/home/kali/Documents/WebStorm-252.26199.162/bin/webstorm",
+    "icon": "/home/kali/Documents/WebStorm-252.26199.162/bin/webstorm.svg",
+    "comment": "java and typescript",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/Webstorm.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "Project Manager",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-Ace#1/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/Ace1.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "FireOPS",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-Fireops/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/comcentre (copy 1).desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false
+  },
+  {
+    "name": "Tool Management",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-Toolkit/run.sh",
+    "icon": "/home/kali/Downloads/png/hackxtra.png",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/tool_management.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false,
+    "terminal": false,
+    "path": "/home/kali/Desktop/HackXtra-Projects/Software/Project-Toolkit"
+  },
+  {
+    "name": "Notes Manager",
+    "exec": "gnome-terminal -- /home/kali/Desktop/HackXtra-Projects/Software/Project-Sapphire/run.sh",
+    "icon": "rednotebook",
+    "comment": "Launch my Python app in virtualenv",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/notemanager.desktop",
+    "last_used": "2025-10-11T14:49:07.315361",
+    "use_count": 4,
+    "favorite": false,
+    "terminal": false,
+    "path": ""
+  },
+  {
+    "name": "Kdenlive",
+    "exec": "'/home/kali/Documents/apps /kdenlive-25.08.1-x86_64_A.AppImage'",
+    "icon": "allvideodownloader",
+    "comment": "video editor",
+    "categories": [
+      ""
+    ],
+    "type": "Application",
+    "desktop_file": "/home/kali/Desktop/Kdenlive.desktop",
+    "last_used": null,
+    "use_count": 0,
+    "favorite": false,
+    "terminal": false,
+    "path": "/home/kali/Videos"
+  }
+]
